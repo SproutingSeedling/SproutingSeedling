@@ -8,8 +8,13 @@
   
 <p align="center"> @finalhornet alt
 
-<img width="457" height="120" alt="1000000680" src="https://github.com/user-attachments/assets/872db338-fc4e-4606-9b35-e9abafa8c831" />
+<p align="center"> .ᐟ.ᐟ Dark/Proship Dni
 
+<p align="center"> ۶ৎ Nonsharing yumes DNI
+
+<img width="157" height="120" alt="1000000681" src="https://github.com/user-attachments/assets/86aa324e-e071-4302-bebf-e8a3491d278c" />
+
+<p align="right"> test
 
 <p align="center"> <img width="2068" height="1340" alt="1000000670" src="https://github.com/user-attachments/assets/814dd8a7-79ed-43a6-9c1c-e38ddf3aa84c" />
 
