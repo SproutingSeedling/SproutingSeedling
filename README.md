@@ -9,3 +9,5 @@
 <p align="center"> <img width="2068" height="1340" alt="1000000670" src="https://github.com/user-attachments/assets/814dd8a7-79ed-43a6-9c1c-e38ddf3aa84c" />
 
 Socials Will Go Here.. eventually ୭ ᵎᵎ 🧁
+
+<p align="center"> ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
