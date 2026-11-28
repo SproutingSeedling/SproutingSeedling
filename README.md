@@ -1,6 +1,8 @@
+<img width="1500" height="500" alt="1000000707" src="https://github.com/user-attachments/assets/ffeb343c-643e-4c0c-bf7c-f9a53d5067b6" />
 
 
-<p align="center"> 󠀠󠀠󠀠󠀠󠀠󠀠𑣲. Myst / Cosmo / Green  Ი𐑼   .ᐟ
+
+<p align="center"> 󠀠󠀠󠀠󠀠󠀠󠀠𑣲. Myst / Cosmo / Seedly  Ი𐑼   .ᐟ
   
 <p align="center"> જ⁀➴ 19 Years Old ▸▸ -15 DNI ⊹ ࣪ ˖ 
   
