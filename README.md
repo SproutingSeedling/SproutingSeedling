@@ -14,9 +14,6 @@
 
 <p align="center"> ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
 
-<p align="right"> <img width="400" height="482" alt="1000000697" src="https://github.com/user-attachments/assets/3edc2f2a-46e7-405a-922d-7e8d597a1a3f" />
-https://github.com/cartlovski
-
 
 
 <p align="center"> <img width="2068" height="1340" alt="1000000670" src="https://github.com/user-attachments/assets/814dd8a7-79ed-43a6-9c1c-e38ddf3aa84c" />
