@@ -12,7 +12,7 @@
 
 <p align="center"> ۶ৎ Nonsharing yumes DNI
 
-<img width="157" height="120" alt="1000000681" src="https://github.com/user-attachments/assets/86aa324e-e071-4302-bebf-e8a3491d278c" />
+<img width="180" height="130" alt="1000000681" src="https://github.com/user-attachments/assets/86aa324e-e071-4302-bebf-e8a3491d278c" />
 
 <p align="right"> test
 
