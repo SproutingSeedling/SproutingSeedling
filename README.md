@@ -1,3 +1,5 @@
+![GitHub followers](https:/sheilds.io)
+
 <p align="center"> 󠀠󠀠󠀠󠀠󠀠󠀠𑣲. Myst / Cosmo / Green  Ი𐑼   .ᐟ
   
 <p align="center"> જ⁀➴ 19 Years Old ▸▸ -15 DNI ⊹ ࣪ ˖ 
