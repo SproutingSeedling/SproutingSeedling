@@ -15,7 +15,7 @@
 <img width="446" height="158" alt="1000000681" src="https://github.com/user-attachments/assets/b017ad96-8c85-4317-8977-6b62a99ec39d" />
 
 
-<p align="right"> [![Alt text](<img width="736" height="414" alt="1000000700" src="https://github.com/user-attachments/assets/99045bec-bff2-4880-9b45-49368997dfc6" />)](https://github.com/cartlovski)
+<p align="right"> <img width="736" height="414" alt="1000000700" src="https://github.com/user-attachments/assets/99045bec-bff2-4880-9b45-49368997dfc6"https://github.com/cartlovski
 
 
 <p align="center"> <img width="2068" height="1340" alt="1000000670" src="https://github.com/user-attachments/assets/814dd8a7-79ed-43a6-9c1c-e38ddf3aa84c" />
