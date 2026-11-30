@@ -20,4 +20,8 @@
 
 <p align="center"> <img width="2068" height="1340" alt="1000000670" src="https://github.com/user-attachments/assets/814dd8a7-79ed-43a6-9c1c-e38ddf3aa84c" />
 
-<p align="center"> Socials Will Go Here.. eventually ୭ ᵎᵎ 🧁
+<div align="center">
+<a href="https://sproutingseedling.atabook.org/"> <img src="https://files.catbox.moe/saqabc.png" width="90" height="60">
+</a> <a href="https://sproutingseedling.straw.page/"> <img src="https://files.catbox.moe/fo4y1n.png" width="90" height="60"></a>
+<a href="https://pronouns.cc/@SproutingSeedling"> <img src="https://files.catbox.moe/pbpn62.png" width="90" height="60"></a>
+</div>
