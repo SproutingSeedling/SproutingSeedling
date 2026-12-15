@@ -12,6 +12,9 @@
 
 <p align="center"> Proud Domophile
 
+<p align="center"> <img width="1200" height="750" alt="1000002174" src="https://github.com/user-attachments/assets/1f4b667e-de29-4e79-b7e2-681696e38b83" />
+
+
 <p align="center"> .ᐟ.ᐟ Dark/Proship Dni
 
 <p align="center"> ۶ৎ Nonsharing yumes DNI
