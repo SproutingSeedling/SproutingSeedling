@@ -12,7 +12,7 @@
 
 <p align="center"> Proud Domophile
 
-<p align="center"> <img width="500" height="200" alt="1000002174" src="https://github.com/user-attachments/assets/1f4b667e-de29-4e79-b7e2-681696e38b83" />
+<p align="center"> <img width="80" height="40" alt="1000002174" src="https://github.com/user-attachments/assets/1f4b667e-de29-4e79-b7e2-681696e38b83" />
 
 
 <p align="center"> .ᐟ.ᐟ Dark/Proship Dni
